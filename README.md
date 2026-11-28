@@ -76,15 +76,15 @@ Java environment configured successfully!
 ## 7. Screenshots
 
 ### JDK Version Verification
-![JDK Version](01- JDK version check.png)
+![JDK Version](01-JDKversioncheck.png)
 
 ### Java Program Execution
-![Java Program](02-Java program.png)
+![Java Program](02-Javaprogram.png)
 
 ### JAVA_HOME Configuration
-![JAVA_HOME](03-Java home.png)
+![JAVA_HOME](03-Javahome.png)
 
-### PATH Configuration
+### PATH Configurations
 ![PATH](04-Path.png)
 
 ## 8. Problems Faced and Solutions
